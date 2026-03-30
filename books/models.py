@@ -25,6 +25,6 @@ from pyexpat import model
 #}
 
 class Book(models.Model):
-    title = model.textField()
+    title = model.TextField()
     author = model.textField()
     isbn = model.textField()
